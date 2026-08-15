@@ -1,4 +1,4 @@
-<picture>
+[<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=2a2a2a&height=120&section=header&text=suman%20mandal&fontSize=28&fontColor=d4c5a9&fontAlignY=45&animation=fadeIn&desc=cs%20student%20%C2%B7%20ml%20%2F%20ai%20%C2%B7%20west%20bengal&descSize=13&descAlignY=70&descColor=888888">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=e8e0d4&height=120&section=header&text=suman%20mandal&fontSize=28&fontColor=4a4035&fontAlignY=45&animation=fadeIn&desc=cs%20student%20%C2%B7%20ml%20%2F%20ai%20%C2%B7%20west%20bengal&descSize=13&descAlignY=70&descColor=888888">
 </picture>
@@ -69,3 +69,4 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=2a2a2a&height=80&section=footer">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=e8e0d4&height=80&section=footer">
 </picture>
+](https://github.com/sayhitosuman)
